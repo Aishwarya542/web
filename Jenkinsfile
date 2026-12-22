@@ -12,7 +12,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Checking Python application'
-                bat 'python -m py_compile app.py'
+                bat 'python -m py_compile first.py'
             }
         }
 
@@ -25,7 +25,7 @@ pipeline {
 
         stage('Run Application') {
             steps {
-                bat 'python app.py'
+                bat 'python first.py'
             }
         }
     }
