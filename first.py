@@ -1,1 +1,1 @@
-first("Aishwarya")
+print("Aishwarya")
